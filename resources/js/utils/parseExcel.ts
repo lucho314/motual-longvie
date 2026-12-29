@@ -37,6 +37,8 @@ const COLUMN_MAPPING = {
   'Com del trab': 'com_del_trab',
   'Inst Cd': 'inst_cd',
   'Taborda': 'taborda',
+  'UOM ': 'uom_',
+  'Adel Vaca': 'adel_vaca',
   'Sb total': 'sub_total',
   'Gas Banc': 'gasto_bancario',
   'TOTAL': 'total',
@@ -130,6 +132,8 @@ export function parseExcelToLiquidaciones(file: File): Promise<ParseResult> {
           com_del_trab: +Number(row['Com del trab']).toFixed(2) || 0,
           inst_cd: +Number(row['Inst Cd']).toFixed(2) || 0,
           taborda: +Number(row['Taborda']).toFixed(2) || 0,
+          uom_: +Number(row['UOM ']).toFixed(2) || 0,
+          adel_vaca: +Number(row['Adel Vaca']).toFixed(2) || 0,
           sub_total: +Number(row['Sb total']).toFixed(2) || 0,
           gasto_bancario: +Number(row['Gas Banc']).toFixed(2) || 0,
           total: +Number(row['TOTAL']).toFixed(2) || 0
