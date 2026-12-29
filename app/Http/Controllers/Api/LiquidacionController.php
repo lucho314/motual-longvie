@@ -153,6 +153,8 @@ class LiquidacionController extends Controller
                 'interes_prestamos',
                 'saldo',
                 'interes_saldo',
+                'adel_vaca',
+                'uom_',
                 'taborda',
                 'inst_cd',
                 'com_del_trab',

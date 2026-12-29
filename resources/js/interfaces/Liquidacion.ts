@@ -36,6 +36,8 @@ export interface Liquidacion {
   com_del_trab: number
   inst_cd: number
   taborda: number
+  uom_: number
+  adel_vaca: number
   sub_total: number
   gasto_bancario: number
   total: number
